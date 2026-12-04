@@ -1,0 +1,100 @@
+{
+  "cleanUrls": true,
+  "redirects": [
+    {
+      "source": "/doorautomation",
+      "destination": "/door-automation",
+      "permanent": true
+    },
+    {
+      "source": "/doorautomation.html",
+      "destination": "/door-automation",
+      "permanent": true
+    },
+    {
+      "source": "/hvm",
+      "destination": "/hvm-hydraulic",
+      "permanent": true
+    },
+    {
+      "source": "/hvm.html",
+      "destination": "/hvm-hydraulic",
+      "permanent": true
+    },
+    {
+      "source": "/Entrance",
+      "destination": "/entrance-control",
+      "permanent": true
+    },
+    {
+      "source": "/Entrance.html",
+      "destination": "/entrance-control",
+      "permanent": true
+    },
+    {
+      "source": "/steel",
+      "destination": "/steel-glass",
+      "permanent": true
+    },
+    {
+      "source": "/steel.html",
+      "destination": "/steel-glass",
+      "permanent": true
+    },
+    {
+      "source": "/services",
+      "destination": "/#services",
+      "permanent": true
+    },
+    {
+      "source": "/services.html",
+      "destination": "/#services",
+      "permanent": true
+    },
+    {
+      "source": "/service-details",
+      "destination": "/#services",
+      "permanent": true
+    },
+    {
+      "source": "/service-details.html",
+      "destination": "/#services",
+      "permanent": true
+    },
+    {
+      "source": "/projects",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/projects.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/project-details.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-details.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/starter-page.html",
+      "destination": "/",
+      "permanent": true
+    }
+  ]
+}
