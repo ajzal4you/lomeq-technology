@@ -521,3 +521,5 @@ a.svc:hover .go { background: var(--hazard); border-color: var(--hazard); color:
 .brand img { height: 50px; mix-blend-mode: normal; }
 .foot-logo { width: 240px; height: auto; }
 @media (max-width: 960px) { .brand img { height: 44px; } }
+.nav a, .btn { white-space: nowrap; }
+@media (max-width: 1180px) and (min-width: 961px) { .nav { gap: 22px; } .brand-sub { display: none; } }
